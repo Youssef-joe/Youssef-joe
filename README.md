@@ -1,7 +1,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Youssef Ali, R & D SWE Engineer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=4C8EDA&center=true&vCenter=true&width=640&lines=Backend+%26+infrastructure+at+heart;I+build+databases+from+the+page+up;Added+MongoDB+support+to+db-studio;Contributing+to+PostgreSQL+tooling;Shipping+developer+tools+for+AI+agents" alt="Typing intro" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=4C8EDA&center=true&vCenter=true&width=640&lines=Backend+%26+infrastructure+at+heart;I+build+databases+from+the+page+up;Added+MongoDB+support+to+db-studio;Fixing+bugs+in+the+MariaDB+server;Contributing+to+PostgreSQL+tooling;Shipping+developer+tools+for+AI+agents" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -26,14 +26,24 @@
 - **[Ayno](https://github.com/Youssef-joe/Ayno)**: open-source Pusher alternative in Elixir.
 - **[TADHKIRAH](https://github.com/Youssef-joe/TADHKIRAH)**: Arabic-first self-accountability app. NestJS, Next.js, PostgreSQL.
 
-### Open source: 12 merged PRs
+### Open source: 18 merged PRs
+
+**MariaDB server (C++)**
+- **MariaDB**: [#6176](https://github.com/MariaDB/server/pull/6176) Fixed an assertion failure when a prepared `INSERT ... VALUES ... UNION VALUES` runs a second time (MDEV-42329)
 
 **PostgreSQL tooling (C)**
 - **pgagroal**: [#995](https://github.com/pgagroal/pgagroal/pull/995) Fixed the macOS build and restored CI runtime verification
 - **pgagroal**: [#969](https://github.com/pgagroal/pgagroal/pull/969) Unit tests for the string helpers
+- **pgexporter**: [#570](https://github.com/pgexporter/pgexporter/pull/570) Unit tests for JSON, values and utils, plus two bugs they uncovered (int64 reading, signal watcher setup)
 - **pgexporter**: [#566](https://github.com/pgexporter/pgexporter/pull/566) Unit tests for string and integer appending
 - **pgvictoria**: [#50](https://github.com/pgvictoria/pgvictoria/pull/50) Unit tests for utility functions
 - **pgopr**: [#71](https://github.com/pgopr/pgopr/pull/71) Unit tests for core logic
+
+**AI tooling (Rust)**
+- **orangu**: [#346](https://github.com/mnemosyne-systems/orangu/pull/346) Shared workspace scan and hashing between search indexes
+- **orangu**: [#345](https://github.com/mnemosyne-systems/orangu/pull/345) Bounded the search diversity pass to the result head
+- **orangu**: [#344](https://github.com/mnemosyne-systems/orangu/pull/344) Fixed a UTF-8 truncation panic in embedding chunks
+- **orangu**: [#334](https://github.com/mnemosyne-systems/orangu/pull/334) Batched read-only tool calls within a turn
 
 **Databases and tools**
 - **db-studio**: [#108](https://github.com/husamql3/db-studio/pull/108) Added MongoDB support (CRUD and schema management)
@@ -45,10 +55,11 @@
 - **meshery.io**: [#2488](https://github.com/meshery/meshery.io/pull/2488) Fixed the getting-started footer link
 
 **In review**
-- **pgagroal**: [#1100](https://github.com/pgagroal/pgagroal/pull/1100) Discard a transaction-pooled backend that still has an unread response
+- **MariaDB**: [#6298](https://github.com/MariaDB/server/pull/6298) `ALTER TABLE ... CONVERT TABLE` crashed the server when the source was a temporary table (MDEV-42679)
 - **MariaDB**: [#6153](https://github.com/MariaDB/server/pull/6153) `ST_DISTANCE()` can return NULL but was not marked nullable (MDEV-42267)
 - **MariaDB**: [#6070](https://github.com/MariaDB/server/pull/6070) mariadb-secure-installation: inform about `test_` databases (MDEV-28824)
-- **orangu**: [#345](https://github.com/mnemosyne-systems/orangu/pull/345), [#346](https://github.com/mnemosyne-systems/orangu/pull/346) Search ranking and shared workspace indexing; [#334](https://github.com/mnemosyne-systems/orangu/pull/334) Batch read-only tool calls
+- **pgagroal**: [#1100](https://github.com/pgagroal/pgagroal/pull/1100) Discard a transaction-pooled backend that still has an unread response
+- **pgagroal**: [#1126](https://github.com/pgagroal/pgagroal/pull/1126) Exit with status 0 after printing the version
 
 ### Stack
 
