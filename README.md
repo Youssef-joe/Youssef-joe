@@ -26,12 +26,14 @@
 - **[Ayno](https://github.com/Youssef-joe/Ayno)**: open-source Pusher alternative in Elixir.
 - **[TADHKIRAH](https://github.com/Youssef-joe/TADHKIRAH)**: Arabic-first self-accountability app. NestJS, Next.js, PostgreSQL.
 
-### Open source: 18 merged PRs
+### Open source: 20 merged PRs
 
 **MariaDB server (C++)**
+- **MariaDB**: [#6298](https://github.com/MariaDB/server/pull/6298) Fixed a server crash on `ALTER TABLE ... CONVERT TABLE` with a temporary source table (MDEV-33131)
 - **MariaDB**: [#6176](https://github.com/MariaDB/server/pull/6176) Fixed an assertion failure when a prepared `INSERT ... VALUES ... UNION VALUES` runs a second time (MDEV-42329)
 
 **PostgreSQL tooling (C)**
+- **pgagroal**: [#1126](https://github.com/pgagroal/pgagroal/pull/1126) Exit with status 0 after printing the version
 - **pgagroal**: [#995](https://github.com/pgagroal/pgagroal/pull/995) Fixed the macOS build and restored CI runtime verification
 - **pgagroal**: [#969](https://github.com/pgagroal/pgagroal/pull/969) Unit tests for the string helpers
 - **pgexporter**: [#570](https://github.com/pgexporter/pgexporter/pull/570) Unit tests for JSON, values and utils, plus two bugs they uncovered (int64 reading, signal watcher setup)
@@ -55,11 +57,11 @@
 - **meshery.io**: [#2488](https://github.com/meshery/meshery.io/pull/2488) Fixed the getting-started footer link
 
 **In review**
-- **MariaDB**: [#6298](https://github.com/MariaDB/server/pull/6298) `ALTER TABLE ... CONVERT TABLE` crashed the server when the source was a temporary table (MDEV-42679)
+- **MariaDB**: [#6334](https://github.com/MariaDB/server/pull/6334) Crash in an `IN` subquery (MDEV-41089)
 - **MariaDB**: [#6153](https://github.com/MariaDB/server/pull/6153) `ST_DISTANCE()` can return NULL but was not marked nullable (MDEV-42267)
 - **MariaDB**: [#6070](https://github.com/MariaDB/server/pull/6070) mariadb-secure-installation: inform about `test_` databases (MDEV-28824)
 - **pgagroal**: [#1100](https://github.com/pgagroal/pgagroal/pull/1100) Discard a transaction-pooled backend that still has an unread response
-- **pgagroal**: [#1126](https://github.com/pgagroal/pgagroal/pull/1126) Exit with status 0 after printing the version
+- **ReifyDB**: [#321](https://github.com/reifydb/reifydb/pull/321) Return a diagnostic for an unknown `CREATE` kind and for `CREATE INDEX` (Rust)
 
 ### Stack
 
